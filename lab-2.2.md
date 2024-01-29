@@ -1,0 +1,1 @@
+in this lab I found out how to get the MAC adress from the source and destination computer. I also figured out how to get an IP using a www. . still the most useful tool I have used is the ping and the ip-config. 
