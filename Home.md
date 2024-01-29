@@ -3,6 +3,7 @@
 * [[journal creation]]
 * [[lab 1.1]]
 * [[lab 2-1]]
+* [[lab 2.2]]
 
 ***
 # Topics
