@@ -1,0 +1,1 @@
+in this lab we just copied 3.1. however, we added the bit where we have to work with a partner and see why the MAC address is different on their end.
