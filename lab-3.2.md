@@ -1,1 +1,3 @@
 in this lab we just copied 3.1. however, we added the bit where we have to work with a partner and see why the MAC address is different on their end.
+
+so we used pinging and wireshark as the tools, pretty simple and straightfoward. Except for the fact that I am an introvert and didn't talk to anyone to find out what their IP address is and just sat in wireshark testing addresses until I  got a reply, but besides that straightfoward.
