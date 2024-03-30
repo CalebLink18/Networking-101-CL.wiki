@@ -15,9 +15,7 @@
 * [[lab 10-1]]
 * [[lab 10.2]]
 
-
+***
 
 * [[setting up RIP]]
-
-***
 # Topics
