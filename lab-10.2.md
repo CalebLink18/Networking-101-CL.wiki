@@ -1,0 +1,1 @@
+in this lab, we screwed with an actual router and went through the layers of authentication and checked the config and changed the hostname. we then restarted the router after changing all of that and saving it to the startup file. then we undid that after the router rebooted after a small eternity.
