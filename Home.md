@@ -18,4 +18,3 @@
 ***
 
 * [[setting up RIP]]
-# Topics
