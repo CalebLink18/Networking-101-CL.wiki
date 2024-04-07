@@ -1,0 +1,1 @@
+in this lab we added a router to a VLAN network and completely ruined the encapsulation and allowed every computer to ping each other. we added a trunk port to a switch and connected that to a router, then added the vlans to the router.
