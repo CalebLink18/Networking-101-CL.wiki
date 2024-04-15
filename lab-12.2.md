@@ -1,0 +1,1 @@
+in this lab we created a wireless connection with broadcast SSID enabled and disabled on a wireless router.
