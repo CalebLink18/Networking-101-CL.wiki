@@ -21,3 +21,4 @@
 ***
 
 * [[setting up RIP]]
+* [[creating a wireless network]]
