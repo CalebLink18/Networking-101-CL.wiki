@@ -22,3 +22,4 @@
 
 * [[setting up RIP]]
 * [[creating a wireless network]]
+* [[Configure a Wireless Client]]
